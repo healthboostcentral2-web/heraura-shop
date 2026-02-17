@@ -1,0 +1,1 @@
+// This file is deprecated. Please refer to main.tsx for the application entry point.
